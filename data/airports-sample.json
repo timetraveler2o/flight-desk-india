@@ -1,0 +1,12 @@
+[
+  { "iata_code": "DEL", "name": "Indira Gandhi International Airport", "city": "New Delhi", "country": "India", "iso": "IN", "continent": "Asia" },
+  { "iata_code": "BOM", "name": "Chhatrapati Shivaji Maharaj International Airport", "city": "Mumbai", "country": "India", "iso": "IN", "continent": "Asia" },
+  { "iata_code": "BLR", "name": "Kempegowda International Airport", "city": "Bengaluru", "country": "India", "iso": "IN", "continent": "Asia" },
+  { "iata_code": "DXB", "name": "Dubai International Airport", "city": "Dubai", "country": "United Arab Emirates", "iso": "AE", "continent": "Asia" },
+  { "iata_code": "LHR", "name": "London Heathrow Airport", "city": "London", "country": "United Kingdom", "iso": "GB", "continent": "Europe" },
+  { "iata_code": "CDG", "name": "Paris Charles de Gaulle Airport", "city": "Paris", "country": "France", "iso": "FR", "continent": "Europe" },
+  { "iata_code": "JFK", "name": "John F. Kennedy International Airport", "city": "New York", "country": "United States", "iso": "US", "continent": "North America" },
+  { "iata_code": "LAX", "name": "Los Angeles International Airport", "city": "Los Angeles", "country": "United States", "iso": "US", "continent": "North America" },
+  { "iata_code": "SYD", "name": "Sydney Kingsford Smith Airport", "city": "Sydney", "country": "Australia", "iso": "AU", "continent": "Oceania" },
+  { "iata_code": "NRT", "name": "Narita International Airport", "city": "Tokyo", "country": "Japan", "iso": "JP", "continent": "Asia" }
+]

@@ -1,0 +1,5 @@
+{
+  "name": "Flight Enquiry Form",
+  "description": "A modern and sleek flight enquiry form that allows users to select trip types, destinations, dates, passenger counts, and submit their travel details.",
+  "requestFramePermissions": []
+}
